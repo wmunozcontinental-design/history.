@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mariposas con clave</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<!-- 🔐 LOGIN -->
+<div id="login">
+  <div class="login-box">
+    <h2>Ingrese clave</h2>
+    <input type="password" id="password" maxlength="4" placeholder="****">
+    <button onclick="checkPassword()">Ingresar</button>
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- 🦋 APP -->
+<div id="app" style="display:none;">
+  <div id="hero">
+    <h1><span>🦋</span><br />Mariposas en mi estomago </h1>
+    <h6>Nuestra historia allisson xd </h6>
+  </div>
+</div>
+
+<script type="module" src="./script.js"></script>
+
+</body>
+</html>
